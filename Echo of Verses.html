@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Echo of Verses | Poetry Collection</title>
+    <meta name="description" content="Discover Echo of Verses, a profound collection of poetry. Available now for 200.">
+
+    <!-- JSON-LD SCHEMA: This is the "Backend" part that promotes your book to Google Search -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Book",
+      "name": "Echo of Verses",
+      "author": {
+        "@type": "Person",
+        "name": "Your Name"
+      },
+      "description": "A moving collection of verses exploring the depths of the soul.",
+      "offers": {
+        "@type": "Offer",
+        "price": "200.00",
+        "priceCurrency": "INR", 
+        "availability": "https://schema.org/InStock",
+        "url": "INSERT_LINK_TO_AMAZON_OR_STORE_HERE"
+      }
+    }
+    </script>
+
+    <style>
+        body { font-family: 'Georgia', serif; background: #fdfbf7; color: #333; text-align: center; padding: 50px; }
+        .container { max-width: 600px; margin: auto; border: 1px solid #ddd; padding: 30px; background: white; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+        h1 { font-style: italic; font-size: 2.5em; }
+        .price { font-size: 1.5em; color: #b12704; margin: 20px 0; }
+        .btn { background: #333; color: white; padding: 15px 30px; text-decoration: none; border-radius: 5px; display: inline-block; transition: 0.3s; }
+        .btn:hover { background: #555; }
+        .share-section { margin-top: 40px; font-size: 0.9em; color: #777; }
+        #quote-display { font-style: italic; margin: 20px 0; min-height: 50px; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Echo of Verses</h1>
+        <p>A Soulful Journey Through Poetry</p>
+        
+        <!-- Random Poem Snippet Generator (Passive Engagement) -->
+        <div id="quote-display">"Loading a verse from the echo..."</div>
+        
+        <div class="price">Price: 200</div>
+        
+        <a href="INSERT_LINK_TO_AMAZON_OR_STORE_HERE" class="btn">Get the Book Now</a>
+
+        <div class="share-section">
+            <p>Loved a verse? Share it and spread the echo.</p>
+            <button onclick="shareVerse()" style="cursor:pointer; border:none; background:none; text-decoration:underline;">Click to Tweet a Verse</button>
+        </div>
+    </div>
+
+    <script>
+        // Array of verses from your book to keep the page fresh for search engines
+        const verses = [
+            "The silence speaks in echoes of old...",
+            "Every verse a shadow of a thought once told...",
+            "Between the lines, the heart finds its home.",
+            "Verses etched in time, like salt in the foam."
+        ];
+
+        // Randomly display a verse
+        const display = document.getElementById('quote-display');
+        const randomVerse = verses[Math.floor(Math.random() * verses.length)];
+        display.innerText = `"${randomVerse}"`;
+
+        // Independent Promotion: One-click Twitter share
+        function shareVerse() {
+            const tweetText = encodeURIComponent(randomVerse + " - From the book 'Echo of Verses'. Get it here: [INSERT_LINK]");
+            window.open(`https://twitter.com/intent/tweet?text=${tweetText}`, '_blank');
+        }
+    </script>
+
+</body>
+</html>
